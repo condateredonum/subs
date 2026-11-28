@@ -1,12 +1,28 @@
 -------------------
-# 2026-11-28 11:10:41
+# 2026-11-28 18:36:03
 [Freemake](https://m.freemake.com/free_video_downloader_solid/) [Y2M](https://real-y2mate.com/) [EZ](https://ezconv.cc/youtube-to-mp4) [OGMP3](https://ogmp3.com/anx) [URL](https://youtubetoolkit.com/tools/url-finder) [[2]](https://www.nicheprowler.com/tools/youtube/youtube-video-finder) [[3]](https://tube.archivarix.net) [[4]](https://skipvids.com) [Comments](https://hadzy.com/) [PullPush](https://search.pullpush.io/)
 | Thumbnail | Title |
 |-----------|-------|
+|![](https://i.ytimg.com/vi/DsiIjXHq010/maxresdefault.jpg) |2026-11-28 17:36:12<br>thomasflight<br>[Does The Odyssey Have Bad Editing?](https://www.youtube.com/watch?v=DsiIjXHq010)<br>[00:22:51] |
+|![](https://i.ytimg.com/vi/bUG55deqDXE/maxresdefault.jpg) |2026-11-28 17:32:50<br>PBoyle<br>[A $1 Trillion Phone Call Saved Nvidia's CEO](https://www.youtube.com/watch?v=bUG55deqDXE)<br>[00:44:19] |
+|![](https://i.ytimg.com/vi/BHC8j4wbN1o/maxresdefault.jpg) |2026-11-28 17:00:33<br>orthodoxkyle<br>[Filioque Taught for 500 YEARS?](https://www.youtube.com/watch?v=BHC8j4wbN1o)<br>[00:24:08] |
+|![](https://i.ytimg.com/vi/8qDGAMRDCsk/maxresdefault.jpg) |2026-11-28 17:00:02<br>oompaville<br>[The New Roswell Files Just Dropped…](https://www.youtube.com/watch?v=8qDGAMRDCsk)<br>[00:38:05] |
+|![](https://i.ytimg.com/vi/62-36ZcvFpg/maxresdefault.jpg) |2026-11-28 16:59:59<br>DarylTalksGames<br>[One Year Playing The Weirdest Games On My Wishlist](https://www.youtube.com/watch?v=62-36ZcvFpg)<br>[01:29:01] |
+|![](https://i.ytimg.com/vi/s19qzPgCex0/maxresdefault.jpg) |2026-11-28 16:36:55<br>knowledgia<br>[Why Didn't The Ottomans Conquer Western Europe?](https://www.youtube.com/watch?v=s19qzPgCex0)<br>[00:02:49] |
+|![](https://i.ytimg.com/vi/NnSsZ07maYY/maxresdefault.jpg) |2026-11-28 16:00:10<br>anawallacejohnson<br>[Winter books to make you weep and feel shattered.](https://www.youtube.com/watch?v=NnSsZ07maYY)<br>[00:22:51] |
+|![](https://i.ytimg.com/vi/oOnCcHe4c98/maxresdefault.jpg) |2026-11-28 16:00:08<br>HouseofEl<br>[Denmark SLAMS Back as Trump Tries NEW Tariffs - Belgium Launches Starlink KILLER](https://www.youtube.com/watch?v=oOnCcHe4c98)<br>[00:15:44] |
+|![](https://i.ytimg.com/vi/W2OfyIqkl3I/maxresdefault.jpg) |2026-11-28 16:00:06<br>redeemed_zoomer<br>[The Essence-Energies Distinction](https://www.youtube.com/watch?v=W2OfyIqkl3I)<br>[00:23:30] |
+|![](https://i.ytimg.com/vi/8Ty0q1VKpWI/maxresdefault.jpg) |2026-11-28 15:30:37<br>moresus<br>[Ohnepixel vs Hasan Situation Just Got Worse…](https://www.youtube.com/watch?v=8Ty0q1VKpWI)<br>[00:34:38] |
+|![](https://i.ytimg.com/vi/ehNN3u_F68M/maxresdefault.jpg) |2026-11-28 14:00:24<br>MonkeyExplains1999<br>[Nvidia's China Crisis Is Scarier Than We Think](https://www.youtube.com/watch?v=ehNN3u_F68M)<br>[00:13:20] |
+|![](https://i.ytimg.com/vi/HGN0LzO8cgw/maxresdefault.jpg) |2026-11-28 13:11:57<br>IzzySealey<br>[6 Boring Habits to Save Serious Money (and still enjoy life)](https://www.youtube.com/watch?v=HGN0LzO8cgw)<br>[00:13:36] |
+|![](https://i.ytimg.com/vi/qV-JDd4V41k/maxresdefault.jpg) |2026-11-28 12:38:43<br>coldfusion<br>[Why Xbox is Dying](https://www.youtube.com/watch?v=qV-JDd4V41k)<br>[00:24:31] |
+|![](https://i.ytimg.com/vi/u8UoLozZJD8/maxresdefault.jpg) |2026-11-28 12:35:28<br>realchris<br>[The bank just failed](https://www.youtube.com/watch?v=u8UoLozZJD8)<br>[00:14:17] |
+|![](https://i.ytimg.com/vi/YDyBI1_rkaA/maxresdefault.jpg) |2026-11-28 12:11:55<br>friendlyjordies<br>[WIPE OUT!!!](https://www.youtube.com/watch?v=YDyBI1_rkaA)<br>[00:10:38] |
+|![](https://i.ytimg.com/vi/jGWsQ_QNBFw/maxresdefault.jpg) |2026-11-28 12:00:13<br>pensioncraft<br>[ETF Fees Explained: Why 0.07% vs 0.14% Barely Matters](https://www.youtube.com/watch?v=jGWsQ_QNBFw)<br>[00:13:09] |
 |![](https://i.ytimg.com/vi/y10fKSMgtaI/maxresdefault.jpg) |2026-11-28 09:30:05<br>mathematrick<br>[Wie schnell findest DU die fehlenden Zahlen?](https://www.youtube.com/watch?v=y10fKSMgtaI)<br>[00:07:12] |
 |![](https://i.ytimg.com/vi/CR1nuAlsX5c/maxresdefault.jpg) |2026-11-28 06:14:50<br>DenysDavydov<br>[Update from Ukraine &#124; This is Massive! Ukraine's Big Counterattack Pushed Russia Back](https://www.youtube.com/watch?v=CR1nuAlsX5c)<br>[00:22:56] |
 |![](https://i.ytimg.com/vi/DLaOqDhbFTU/maxresdefault.jpg) |2026-11-28 06:13:38<br>first_class_amateur<br>[Trucker's Hitch That Releases INSTANTLY [Panic Hitch]](https://www.youtube.com/watch?v=DLaOqDhbFTU)<br>[00:05:38] |
-|![](https://i.ytimg.com/vi/2SYtW7NO8X8/maxresdefault.jpg) |2026-11-28 03:43:41<br>1420channel<br>[34 most outspoken Russians in our street interviews](https://www.youtube.com/watch?v=2SYtW7NO8X8)<br>[00:18:27] |
+|![](https://i.ytimg.com/vi/2SYtW7NO8X8/maxresdefault.jpg) |2026-11-28 03:43:41<br>1420channel<br>[34 most anti-war Russians in street interviews](https://www.youtube.com/watch?v=2SYtW7NO8X8)<br>[00:18:27] |
 |![](https://i.ytimg.com/vi/F68Qg-ocVFA/maxresdefault.jpg) |2026-11-28 03:00:27<br>penguinz0<br>[Streaming Driver Causes Major Accident](https://www.youtube.com/watch?v=F68Qg-ocVFA)<br>[00:12:28] |
 |![](https://i.ytimg.com/vi/xehMzfht5ok/maxresdefault.jpg) |2026-11-28 01:34:24<br>realchris<br>[They just called a panic meeting](https://www.youtube.com/watch?v=xehMzfht5ok)<br>[00:14:02] |
 |![](https://i.ytimg.com/vi/Twk1VhXwxRI/maxresdefault.jpg) |2026-11-27 22:54:55<br>HowMoneyWorks<br>[Was Jensen Just The First AI Bailout?](https://www.youtube.com/watch?v=Twk1VhXwxRI)<br>[00:14:34] |
@@ -33,7 +49,7 @@
 |![](https://i.ytimg.com/vi/g6E8dUXzB3A/maxresdefault.jpg) |2026-11-27 16:10:27<br>miarosemcgrath<br>[Creator to CEO &#124; How I stay organised](https://www.youtube.com/watch?v=g6E8dUXzB3A)<br>[00:11:47] |
 |![](https://i.ytimg.com/vi/3Wk5HQX7kCE/maxresdefault.jpg) |2026-11-27 16:03:26<br>hankschannel<br>[John Green found a new way to die in GTA6](https://www.youtube.com/watch?v=3Wk5HQX7kCE)<br>[00:08:50] |
 |![](https://i.ytimg.com/vi/BPeZA9AK-tk/maxresdefault.jpg) |2026-11-27 15:59:39<br>financialinterestcom<br>[This would be the best Junior ISA, if only they'd fix this...](https://www.youtube.com/watch?v=BPeZA9AK-tk)<br>[00:09:07] |
-|![](https://i.ytimg.com/vi/rdzi1BdjG3Y/maxresdefault.jpg) |2026-11-27 15:48:54<br>knowledgia<br>[Why Romans Didn’t Want To Conquer More](https://www.youtube.com/watch?v=rdzi1BdjG3Y)<br>[01:17:10] |
+|![](https://i.ytimg.com/vi/rdzi1BdjG3Y/maxresdefault.jpg) |2026-11-27 15:48:54<br>knowledgia<br>[Why Romans Didn’t Want To Conquer More - ALL PARTS](https://www.youtube.com/watch?v=rdzi1BdjG3Y)<br>[01:17:10] |
 |![](https://i.ytimg.com/vi/ANyMV5uZi-o/maxresdefault.jpg) |2026-11-27 15:30:39<br>moresus<br>[Hasan Dog Shocking Situation Just Went Nuclear..](https://www.youtube.com/watch?v=ANyMV5uZi-o)<br>[00:35:34] |
 |![](https://i.ytimg.com/vi/VMRX0lGeSTQ/maxresdefault.jpg) |2026-11-27 15:15:07<br>MoneyMacro<br>[Is China becoming the next Japan after all?](https://www.youtube.com/watch?v=VMRX0lGeSTQ)<br>[00:21:34] |
 |![](https://i.ytimg.com/vi/kJTDEjLXhnM/maxresdefault.jpg) |2026-11-27 15:00:33<br>BusinessInsider<br>[Could you handle "the pit" at #Navy Officer Candidate School? #military #training #OCS #bootcamp](https://www.youtube.com/watch?v=kJTDEjLXhnM)<br>[00:02:59] |
@@ -52,7 +68,6 @@
 |![](https://i.ytimg.com/vi/b7LJGhb81OQ/maxresdefault.jpg) |2026-11-27 00:18:43<br>felifromgermany<br>[1 Year in Germany: Is my American husband SITTING DOWN TO PEE?! *Q&A Part 3*](https://www.youtube.com/watch?v=b7LJGhb81OQ)<br>[00:18:28] |
 |![](https://i.ytimg.com/vi/WR9sNt3eIWU/maxresdefault.jpg) |2026-11-27 00:08:17<br>bankofenglanduk<br>[Financial Stability Report Press Conference, 26 November 2026](https://www.youtube.com/watch?v=WR9sNt3eIWU)<br>[00:59:44] |
 |![](https://i.ytimg.com/vi/w7CWbx0K-zg/maxresdefault.jpg) |2026-11-26 22:43:59<br>nnnimroddd<br>[Station Eleven Hamlet](https://www.youtube.com/watch?v=w7CWbx0K-zg)<br>[00:03:59] |
-|![](https://i.ytimg.com/vi/JeXYPQJKg1E/maxresdefault.jpg) |2026-11-26 22:05:29<br>realchris<br>[Trump just S**&* his Thanksgiving](https://www.youtube.com/watch?v=JeXYPQJKg1E)<br>[00:12:36] |
 |![](https://i.ytimg.com/vi/U5AEWAomxwQ/maxresdefault.jpg) |2026-11-26 21:52:39<br>AnnafromUkraine<br>[RUSSIANS REACT: REAL COST OF THE WAR Vlog 1605: War in Ukraine](https://www.youtube.com/watch?v=U5AEWAomxwQ)<br>[00:10:02] |
 |![](https://i.ytimg.com/vi/WJYyq6Kh6EA/maxresdefault.jpg) |2026-11-26 21:16:17<br>rationalityrules<br>[How to TRAP a Racist With His Own Words](https://www.youtube.com/watch?v=WJYyq6Kh6EA)<br>[00:38:52] |
 |![](https://i.ytimg.com/vi/hvr_5EqPTDE/maxresdefault.jpg) |2026-11-26 20:00:13<br>prestonstewart<br>[The Only American Journalist Inside Occupied Oleshky](https://www.youtube.com/watch?v=hvr_5EqPTDE)<br>[00:35:38] |
@@ -61,7 +76,6 @@
 |![](https://i.ytimg.com/vi/MOxT_NQO690/maxresdefault.jpg) |2026-11-26 18:00:22<br>chrispalmer24<br>[New UK Investor Data: Are You Ahead or Behind?](https://www.youtube.com/watch?v=MOxT_NQO690)<br>[00:12:22] |
 |![](https://i.ytimg.com/vi/P-qPXP_O6Cs/maxresdefault.jpg) |2026-11-26 18:00:21<br>TheTechReportTR<br>[Anthropic: ‘The world’s biggest penny stock’ &#124; David Gerard](https://www.youtube.com/watch?v=P-qPXP_O6Cs)<br>[00:34:02] |
 |![](https://i.ytimg.com/vi/ELFEJvsZ0ss/maxresdefault.jpg) |2026-11-26 18:00:10<br>restpoliticsus<br>[The Real RFK Jr: MAHA’s Wake Up Call](https://www.youtube.com/watch?v=ELFEJvsZ0ss)<br>[00:39:47] |
-|![](https://i.ytimg.com/vi/r9_SJrBzOwU/maxresdefault.jpg) |2026-11-26 18:00:01<br>jubilee<br>[Tashika, Debra and Loren discuss Erika Kirk #erikakirk #charliekirk #debate #roundtable #jubilee](https://www.youtube.com/watch?v=r9_SJrBzOwU)<br>[00:02:15] |
 |![](https://i.ytimg.com/vi/zNfVj4ZLWpY/maxresdefault.jpg) |2026-11-26 17:57:15<br>history_revealed<br>[The BBC Are at it Again!](https://www.youtube.com/watch?v=zNfVj4ZLWpY)<br>[00:16:29] |
 |![](https://i.ytimg.com/vi/Fe8RO4aHOP8/maxresdefault.jpg) |2026-11-26 17:00:32<br>orthodoxkyle<br>[Heaven will have ENDLESS Fun?](https://www.youtube.com/watch?v=Fe8RO4aHOP8)<br>[00:09:08] |
 |![](https://i.ytimg.com/vi/2QnySxuM7v8/maxresdefault.jpg) |2026-11-26 17:00:12<br>penguinz0<br>[He Might be Having the Saddest Thanksgiving](https://www.youtube.com/watch?v=2QnySxuM7v8)<br>[00:15:38] |
@@ -153,7 +167,6 @@
 |![](https://i.ytimg.com/vi/y-2WQi_smVY/maxresdefault.jpg) |2026-11-23 23:08:23<br>LaelHansen<br>[EVERYONE'S REMOVING THEIR EYELIDS... AND IT'S DISTURBING](https://www.youtube.com/watch?v=y-2WQi_smVY)<br>[00:35:31] |
 |![](https://i.ytimg.com/vi/69nTuZmphM0/maxresdefault.jpg) |2026-11-23 22:31:51<br>AtriocClips<br>[He's Back](https://www.youtube.com/watch?v=69nTuZmphM0)<br>[00:17:27] |
 |![](https://i.ytimg.com/vi/INqZwVKmP00/maxresdefault.jpg) |2026-11-23 22:15:13<br>americanredact<br>[The H3 Situation Just Went Nuclear](https://www.youtube.com/watch?v=INqZwVKmP00)<br>[00:20:46] |
-|![](https://i.ytimg.com/vi/UF2pJhkmIN4/maxresdefault.jpg) |2026-11-23 21:56:03<br>AnnafromUkraine<br>[RUSSIA UNDER ATTACK EVERYWHERE: CORVETTE MERKURY, CARGO SHIP MV ANGARA Vlog 1602: War in Ukraine](https://www.youtube.com/watch?v=UF2pJhkmIN4)<br>[00:10:52] |
 |![](https://i.ytimg.com/vi/cc5C8hRblBY/maxresdefault.jpg) |2026-11-23 21:10:51<br>mkbhd<br>[I'm Starting Over](https://www.youtube.com/watch?v=cc5C8hRblBY)<br>[00:21:36] |
 |![](https://i.ytimg.com/vi/7FIufJFQpIE/maxresdefault.jpg) |2026-11-23 19:39:56<br>hankschannel<br>[It's Worth Being Angry About This](https://www.youtube.com/watch?v=7FIufJFQpIE)<br>[00:14:57] |
 |![](https://i.ytimg.com/vi/2XhpxKX3d0M/maxresdefault.jpg) |2026-11-23 18:29:16<br>Monetary-Matters<br>[Gavin Baker: The Market's AI ROI Math Is Missing Something BIG (Here’s Why)](https://www.youtube.com/watch?v=2XhpxKX3d0M)<br>[00:15:41] |
@@ -161,15 +174,12 @@
 |![](https://i.ytimg.com/vi/YWR2G4Mm8bg/maxresdefault.jpg) |2026-11-23 18:00:13<br>LouExtras<br>[Kevin Hart: Comedy's Biggest Sellout](https://www.youtube.com/watch?v=YWR2G4Mm8bg)<br>[00:26:56] |
 |![](https://i.ytimg.com/vi/YZGvm-tZQic/maxresdefault.jpg) |2026-11-23 18:00:10<br>RachelOates<br>[Shoe0nHead's Cornell 7 Defence Is Disgusting](https://www.youtube.com/watch?v=YZGvm-tZQic)<br>[01:50:32] |
 |![](https://i.ytimg.com/vi/hd-FdWslJrQ/maxresdefault.jpg) |2026-11-23 18:00:09<br>leenanorms<br>[I went to a glasses workshop & made my dream pair.](https://www.youtube.com/watch?v=hd-FdWslJrQ)<br>[00:16:15] |
-|![](https://i.ytimg.com/vi/tqOiUQUW5_E/maxresdefault.jpg) |2026-11-23 18:00:07<br>restpoliticsus<br>[How Trump is Exploiting Iran’s Dirty Bomb Threat](https://www.youtube.com/watch?v=tqOiUQUW5_E)<br>[00:36:49] |
 |![](https://i.ytimg.com/vi/VdQxiB1RU8M/maxresdefault.jpg) |2026-11-23 17:00:32<br>HorsesOnYT<br>[The City DEMANDS](https://www.youtube.com/watch?v=VdQxiB1RU8M)<br>[00:02:02] |
 |![](https://i.ytimg.com/vi/aWJRABCXJYw/maxresdefault.jpg) |2026-11-23 17:00:30<br>prettypennyclub<br>[2.3 Million UK Mortgages Expire in 2027. What Happens Next?](https://www.youtube.com/watch?v=aWJRABCXJYw)<br>[00:12:34] |
 |![](https://i.ytimg.com/vi/gOkCbPkFV2c/maxresdefault.jpg) |2026-11-23 17:00:26<br>gremlita<br>[The Crazy World of Vertical Microdramas](https://www.youtube.com/watch?v=gOkCbPkFV2c)<br>[00:46:01] |
 |![](https://i.ytimg.com/vi/NPADEt7Fwwo/maxresdefault.jpg) |2026-11-23 17:00:25<br>theantibot<br>[christian women are in a friendship recession.](https://www.youtube.com/watch?v=NPADEt7Fwwo)<br>[00:54:39] |
-|![](https://i.ytimg.com/vi/ah4JH-SaaTc/maxresdefault.jpg) |2026-11-23 17:00:13<br>orthodoxkyle<br>[Your Ego Is KILLING You…](https://www.youtube.com/watch?v=ah4JH-SaaTc)<br>[00:10:48] |
 |![](https://i.ytimg.com/vi/TGsr-HC0sEE/maxresdefault.jpg) |2026-11-23 16:43:08<br>economicshelp<br>[A Million Young Brits Don't Work. 62% Never Have.](https://www.youtube.com/watch?v=TGsr-HC0sEE)<br>[00:11:55] |
 |![](https://i.ytimg.com/vi/9XcHuLOukLo/maxresdefault.jpg) |2026-11-23 16:00:12<br>PodcastCringe<br>[Joe Rogan’s CIA Handler Is Compromised](https://www.youtube.com/watch?v=9XcHuLOukLo)<br>[00:19:40] |
-|![](https://i.ytimg.com/vi/kIMI_eGKFIE/maxresdefault.jpg) |2026-11-23 15:30:36<br>moresus<br>[Asmongold Situation Just Went Nuclear.. #527](https://www.youtube.com/watch?v=kIMI_eGKFIE)<br>[00:35:12] |
 |![](https://i.ytimg.com/vi/F1RSyAiS4uA/maxresdefault.jpg) |2026-11-23 15:01:36<br>nobodyspecialfinance<br>[Jensen Huang Reinstated as Nvidia CEO](https://www.youtube.com/watch?v=F1RSyAiS4uA)<br>[00:43:59] |
 |![](https://i.ytimg.com/vi/zZobuafm0VU/maxresdefault.jpg) |2026-11-23 14:02:32<br>EconomicShift<br>[US Financial BLOODBATH Begins – Japan Is About to Pull the Final Trigger](https://www.youtube.com/watch?v=zZobuafm0VU)<br>[00:09:29] |
 |![](https://i.ytimg.com/vi/rt_tUkMzXTE/maxresdefault.jpg) |2026-11-23 14:00:02<br>susannahfriesenofficial<br>[TikTok’s “Cure” for BRAIN ROT Is All Over My Feed... Can We Just Log OFF?!](https://www.youtube.com/watch?v=rt_tUkMzXTE)<br>[00:37:26] |
@@ -244,7 +254,6 @@
 |![](https://i.ytimg.com/vi/yWPf7QKXRj8/maxresdefault.jpg) |2026-11-20 00:31:16<br>hutch<br>[Libbin It Up In Vice City !60fps](https://www.youtube.com/watch?v=yWPf7QKXRj8)<br>[05:20:54] |
 |![](https://i.ytimg.com/vi/N_2BOQ7Xa3Q/maxresdefault.jpg) |2026-11-19 23:11:23<br>spaghettios<br>[America Has a Christian Nationalist Problem](https://www.youtube.com/watch?v=N_2BOQ7Xa3Q)<br>[00:51:11] |
 |![](https://i.ytimg.com/vi/PVO-g7KdP78/maxresdefault.jpg) |2026-11-19 23:00:06<br>RobsMedia25<br>[Ranking All 30 Fishtank Freeloaders](https://www.youtube.com/watch?v=PVO-g7KdP78)<br>[01:55:11] |
-|![](https://i.ytimg.com/vi/UJdbKVlvneo/maxresdefault.jpg) |2026-11-19 22:02:28<br>redeemed_zoomer<br>[What each denomination thinks of each other (based on the poll I did of 2,000 of my subscribers)](https://www.youtube.com/watch?v=UJdbKVlvneo)<br>[00:08:03] |
 |![](https://i.ytimg.com/vi/gVd1D6qLvpc/maxresdefault.jpg) |2026-11-19 19:09:29<br>danmurrellmovies<br>[The Further Mis-Adventures of Cliff Booth - Movie Review](https://www.youtube.com/watch?v=gVd1D6qLvpc)<br>[00:08:51] |
 |![](https://i.ytimg.com/vi/X7q8jD15MFw/maxresdefault.jpg) |2026-11-19 19:00:39<br>jamessinclairentrepreneur<br>[A Week in My Life as a Business Owner. The Good, the Bad and the Expensive](https://www.youtube.com/watch?v=X7q8jD15MFw)<br>[00:24:02] |
 |![](https://i.ytimg.com/vi/6Ogg_OR7Qwk/maxresdefault.jpg) |2026-11-19 19:00:23<br>VirtualReviewer<br>[The H3 Situation Can't Stop Blowing Up](https://www.youtube.com/watch?v=6Ogg_OR7Qwk)<br>[00:30:39] |
@@ -338,7 +347,6 @@
 |![](https://i.ytimg.com/vi/jgtfkaQy4u0/maxresdefault.jpg) |2026-11-14 17:00:26<br>theantibot<br>[tiktok christians are accidentally casting spells.](https://www.youtube.com/watch?v=jgtfkaQy4u0)<br>[00:37:11] |
 |![](https://i.ytimg.com/vi/GWK8ogjsts8/maxresdefault.jpg) |2026-11-14 16:45:39<br>oompaville<br>[Why Does Everyone Think They've Been Replaced?](https://www.youtube.com/watch?v=GWK8ogjsts8)<br>[00:27:09] |
 |![](https://i.ytimg.com/vi/UIvve0QmZmo/maxresdefault.jpg) |2026-11-14 16:00:36<br>anawallacejohnson<br>[Reading BERSERK for the First Time (i've never been more invested in the story)](https://www.youtube.com/watch?v=UIvve0QmZmo)<br>[00:35:51] |
-|![](https://i.ytimg.com/vi/wQrUPQaDZH0/maxresdefault.jpg) |2026-11-14 16:00:09<br>HouseofEl<br>[Turns out I'm Great At Predictions, And That Worries Me](https://www.youtube.com/watch?v=wQrUPQaDZH0)<br>[00:16:19] |
 |![](https://i.ytimg.com/vi/S7ivkDvgTaY/maxresdefault.jpg) |2026-11-14 12:00:04<br>pensioncraft<br>[What's Working in the 2026 Stock Market: Autumn Update](https://www.youtube.com/watch?v=S7ivkDvgTaY)<br>[00:15:26] |
 |![](https://i.ytimg.com/vi/oTcH2M_Hugc/maxresdefault.jpg) |2026-11-14 10:53:17<br>chrispalmer24<br>[What Did Nvidia Just Do to Index Funds?](https://www.youtube.com/watch?v=oTcH2M_Hugc)<br>[00:13:18] |
 |![](https://i.ytimg.com/vi/_b2uJdW7Ql8/maxresdefault.jpg) |2026-11-14 09:31:26<br>mathematrick<br>[Welche Kurve ist länger: BLAU oder ROT? 🤔](https://www.youtube.com/watch?v=_b2uJdW7Ql8)<br>[00:08:37] |
@@ -353,10 +361,8 @@
 |![](https://i.ytimg.com/vi/pjNnDQgAvOw/maxresdefault.jpg) |2026-11-13 14:17:26<br>coldfusion<br>[How 3 Million People Got Locked Out of their Bank](https://www.youtube.com/watch?v=pjNnDQgAvOw)<br>[00:16:24] |
 |![](https://i.ytimg.com/vi/cf2Agn9RHuQ/maxresdefault.jpg) |2026-11-13 14:00:32<br>GoodWorkMB<br>[What happened to the power lunch?](https://www.youtube.com/watch?v=cf2Agn9RHuQ)<br>[00:14:47] |
 |![](https://i.ytimg.com/vi/2-LLezqHwYg/maxresdefault.jpg) |2026-11-13 13:30:25<br>VirtualReviewer<br>[Exhibit A: 25 More Reasons Russell Brand Belongs Behind Bars](https://www.youtube.com/watch?v=2-LLezqHwYg)<br>[00:32:51] |
-|![](https://i.ytimg.com/vi/FOC7cnn2c3k/maxresdefault.jpg) |2026-11-13 00:41:03<br>first_class_amateur<br>[One-Handed Truck Hitch That LOCKS Itself [Trucker's Hitch]](https://www.youtube.com/watch?v=FOC7cnn2c3k)<br>[00:04:28] |
 |![](https://i.ytimg.com/vi/CYCuN6KU0Xw/maxresdefault.jpg) |2026-11-12 22:41:01<br>americanredact<br>[They Took The Bait](https://www.youtube.com/watch?v=CYCuN6KU0Xw)<br>[00:16:30] |
 |![](https://i.ytimg.com/vi/xUT0rinlkzw/maxresdefault.jpg) |2026-11-12 21:54:35<br>mathqueensusanne<br>[Can You Solve This In 10 SECONDS?](https://www.youtube.com/watch?v=xUT0rinlkzw)<br>[00:03:49] |
-|![](https://i.ytimg.com/vi/SDd2xaXuhao/maxresdefault.jpg) |2026-11-12 20:06:31<br>pensioncraft<br>[Is the AI Bubble Popping? Market Sell-off & Live Q&A](https://www.youtube.com/watch?v=SDd2xaXuhao)<br>[01:02:45] |
 |![](https://i.ytimg.com/vi/RpBZNCOsvVQ/maxresdefault.jpg) |2026-11-12 19:00:25<br>jamessinclairentrepreneur<br>[Trying to SAVE my Failing Business](https://www.youtube.com/watch?v=RpBZNCOsvVQ)<br>[00:14:07] |
 |![](https://i.ytimg.com/vi/j3EtsJfg-uQ/maxresdefault.jpg) |2026-11-12 18:20:36<br>Galatea-and-Acis<br>[Kim Kardashian thinks you're stupid](https://www.youtube.com/watch?v=j3EtsJfg-uQ)<br>[00:37:35] |
 |![](https://i.ytimg.com/vi/SINuOIq0ZIg/maxresdefault.jpg) |2026-11-12 17:00:09<br>LouExtras<br>[George Janko Was Right About Logan Paul](https://www.youtube.com/watch?v=SINuOIq0ZIg)<br>[00:53:01] |
@@ -373,7 +379,6 @@
 |![](https://i.ytimg.com/vi/9XMMIsmfURg/sddefault.jpg) |2026-11-11 17:00:26<br>bookswithemilyfox<br>[Reacting to the Goodreads Choice Awards 2026 (Votes + Predictions)](https://www.youtube.com/watch?v=9XMMIsmfURg)<br>[00:24:53] |
 |![](https://i.ytimg.com/vi/YuYttcHvLJ4/maxresdefault.jpg) |2026-11-11 16:12:58<br>oompaville<br>[Would Israel Use Its Secret Bomb To Survive?](https://www.youtube.com/watch?v=YuYttcHvLJ4)<br>[00:39:13] |
 |![](https://i.ytimg.com/vi/fSI7O92UYNs/maxresdefault.jpg) |2026-11-11 16:00:04<br>PodcastCringe<br>[The Kill Tony Situation Is Crazy](https://www.youtube.com/watch?v=fSI7O92UYNs)<br>[00:21:25] |
-|![](https://i.ytimg.com/vi/g9ovGDzxpM4/maxresdefault.jpg) |2026-11-11 14:32:30<br>knowledgia<br>[When Thousands of Bulgars were Blinded &#124; The Battle of Kleidion - 1014](https://www.youtube.com/watch?v=g9ovGDzxpM4)<br>[00:20:37] |
 |![](https://i.ytimg.com/vi/FsEbLPqeo7k/maxresdefault.jpg) |2026-11-11 13:49:23<br>coldfusion<br>[The Man Who Refused to be a Trillionaire](https://www.youtube.com/watch?v=FsEbLPqeo7k)<br>[00:25:40] |
 |![](https://i.ytimg.com/vi/8omKCD_lsNY/maxresdefault.jpg) |2026-11-11 12:42:00<br>japanesewhoyuta<br>[One Year on YouTube, Some Thoughts / Life In Japan 🇯🇵](https://www.youtube.com/watch?v=8omKCD_lsNY)<br>[00:12:35] |
 |![](https://i.ytimg.com/vi/amwO4GVl234/maxresdefault.jpg) |2026-11-11 06:00:00<br>manyhappyreturnspodcast<br>[Inside an Index Fund: Why “Passive” Is a Misleading Word](https://www.youtube.com/watch?v=amwO4GVl234)<br>[00:51:35] |
@@ -406,7 +411,6 @@
 |![](https://i.ytimg.com/vi/GZcYn3fTYUM/maxresdefault.jpg) |2026-11-07 20:29:17<br>atrioc<br>[They Put Jacksepticeye In Hitman. Speedrunners Destroyed Him.](https://www.youtube.com/watch?v=GZcYn3fTYUM)<br>[00:24:01] |
 |![](https://i.ytimg.com/vi/Pn_XVwOENWY/maxresdefault.jpg) |2026-11-07 20:00:05<br>TurkeyTom<br>[Ethan, It’s Over…](https://www.youtube.com/watch?v=Pn_XVwOENWY)<br>[00:39:48] |
 |![](https://i.ytimg.com/vi/ApdEv6Y1RYE/maxresdefault.jpg) |2026-11-07 19:15:07<br>marinamcbain<br>[Grown Women Are Acting Like Babies… And It's Getting DISTURBING](https://www.youtube.com/watch?v=ApdEv6Y1RYE)<br>[00:26:30] |
-|![](https://i.ytimg.com/vi/HPrBY5Qa700/maxresdefault.jpg) |2026-11-07 17:14:26<br>oompaville<br>[5 Billion Milk Cartons Saved How Many Children?](https://www.youtube.com/watch?v=HPrBY5Qa700)<br>[00:20:56] |
 |![](https://i.ytimg.com/vi/4SvMBQ4q5NU/maxresdefault.jpg) |2026-11-07 17:09:39<br>spectacles-dm<br>[The Insanity of American Nazism](https://www.youtube.com/watch?v=4SvMBQ4q5NU)<br>[00:34:23] |
 |![](https://i.ytimg.com/vi/xod_mCN-K38/maxresdefault.jpg) |2026-11-07 16:32:11<br>RealEngineering<br>[What Is Worth Saving Before the ISS Deorbits?](https://www.youtube.com/watch?v=xod_mCN-K38)<br>[00:20:59] |
 |![](https://i.ytimg.com/vi/N-YI4D73J74/maxresdefault.jpg) |2026-11-07 16:01:18<br>anawallacejohnson<br>[The 10 Books that Less than 1,000 People Have Read.](https://www.youtube.com/watch?v=N-YI4D73J74)<br>[00:26:45] |
@@ -452,7 +456,6 @@
 |![](https://i.ytimg.com/vi/3Arr0MZl15E/maxresdefault.jpg) |2026-11-03 23:06:41<br>2lazy2tryYT<br>[Hila Divorces Ethan Klein and The H3 Crew Is Freaking Out](https://www.youtube.com/watch?v=3Arr0MZl15E)<br>[00:18:53] |
 |![](https://i.ytimg.com/vi/iP6Jvva2OjQ/maxresdefault.jpg) |2026-11-03 13:30:04<br>MoneyMacro<br>[How Korea built a world class defence industry from scratch](https://www.youtube.com/watch?v=iP6Jvva2OjQ)<br>[00:29:12] |
 |![](https://i.ytimg.com/vi/JseObZa_h5E/maxresdefault.jpg) |2026-11-02 15:58:13<br>CamKirkham<br>[The Matthew Perry Documentary is SO Disturbing](https://www.youtube.com/watch?v=JseObZa_h5E)<br>[01:38:02] |
-|![](https://i.ytimg.com/vi/Sb1_j9A25nQ/maxresdefault.jpg) |2026-11-02 14:49:00<br>coldfusion<br>[Why Apple Seems Confused](https://www.youtube.com/watch?v=Sb1_j9A25nQ)<br>[00:12:24] |
 |![](https://i.ytimg.com/vi/x-_bACTqJ9Y/maxresdefault.jpg) |2026-11-02 14:00:43<br>susannahfriesenofficial<br>[TikTok Influencers’ “Self Care” Routines Are Out of CONTROL](https://www.youtube.com/watch?v=x-_bACTqJ9Y)<br>[00:41:57] |
 |![](https://i.ytimg.com/vi/Eg-Fl4jt4W0/sddefault.jpg) |2026-11-02 11:53:24<br>japanesewhoyuta<br>[Autumn in Japan 🇯🇵 Walking Around Hanno, Saitama — Just One Hour from Tokyo](https://www.youtube.com/watch?v=Eg-Fl4jt4W0)<br>[00:43:57] |
 |![](https://i.ytimg.com/vi/-oWnmz-vS2M/maxresdefault.jpg) |2026-11-02 05:25:00<br>carneadesofcyrene<br>[What is the Social Contract?](https://www.youtube.com/watch?v=-oWnmz-vS2M)<br>[00:11:00] |
@@ -528,9 +531,7 @@
 |![](https://i.ytimg.com/vi/iZy6zkHM1m8/maxresdefault.jpg) |2026-10-24 19:15:07<br>marinamcbain<br>[Mom Influencers Are Getting Genuinely DISTURBING…](https://www.youtube.com/watch?v=iZy6zkHM1m8)<br>[00:29:11] |
 |![](https://i.ytimg.com/vi/Ucoi9FoP6gM/maxresdefault.jpg) |2026-10-24 17:47:38<br>KianaDocherty<br>[Chocolate Is INEDIBLE Now... But Why?](https://www.youtube.com/watch?v=Ucoi9FoP6gM)<br>[00:25:40] |
 |![](https://i.ytimg.com/vi/xsGGqqdKXNE/maxresdefault.jpg) |2026-10-24 17:30:14<br>unsolicitedadvice9198<br>[The Most Disturbed Book I've Ever Read &#124; Kafka's The Castle](https://www.youtube.com/watch?v=xsGGqqdKXNE)<br>[01:03:03] |
-|![](https://i.ytimg.com/vi/NyOeLB0WVNE/maxresdefault.jpg) |2026-10-24 16:06:23<br>PBoyle<br>[Elon Musk’s Power Plant on Wheels](https://www.youtube.com/watch?v=NyOeLB0WVNE)<br>[00:31:01] |
 |![](https://i.ytimg.com/vi/-H0iFbaZdAs/maxresdefault.jpg) |2026-10-24 16:01:45<br>thomasflight<br>[Why The Elizabeth Holmes Doc is so Wild](https://www.youtube.com/watch?v=-H0iFbaZdAs)<br>[00:42:21] |
-|![](https://i.ytimg.com/vi/xt0uRr37M2s/maxresdefault.jpg) |2026-10-24 16:01:42<br>anawallacejohnson<br>[An egregiously long review of every book I've read so far this year.](https://www.youtube.com/watch?v=xt0uRr37M2s)<br>[01:40:27] |
 |![](https://i.ytimg.com/vi/EhbkCW3iTvA/maxresdefault.jpg) |2026-10-24 14:19:41<br>HowMoneyWorks<br>[How American Real Estate Is Delaying The Inevitable... For Now](https://www.youtube.com/watch?v=EhbkCW3iTvA)<br>[00:20:34] |
 |![](https://i.ytimg.com/vi/iP6n2zTHtUQ/maxresdefault.jpg) |2026-10-24 14:00:25<br>robwords<br>[Some countries have the wrong name.](https://www.youtube.com/watch?v=iP6n2zTHtUQ)<br>[00:21:23] |
 |![](https://i.ytimg.com/vi/5DCGmIcZ_7k/maxresdefault.jpg) |2026-10-24 08:00:37<br>decodinggeopoliticspodcast<br>[Tim Snyder: America Has Chosen to Self-Destruct - And Russia’s Real Problem Is Just Beginning](https://www.youtube.com/watch?v=5DCGmIcZ_7k)<br>[00:26:42] |
@@ -775,7 +776,6 @@
 |![](https://i.ytimg.com/vi/bmrOrlS6O6o/maxresdefault.jpg) |2026-06-28 14:30:19<br>sierraroselyn<br>[what I wish I knew before losing weight...](https://www.youtube.com/watch?v=bmrOrlS6O6o)<br>[00:13:59] |
 |![](https://i.ytimg.com/vi/Q_fBX-0RTeA/maxresdefault.jpg) |2026-06-27 17:09:59<br>Tom_Nicholas<br>[Britain's New Anti-Trans Laws, Explained](https://www.youtube.com/watch?v=Q_fBX-0RTeA)<br>[00:41:05] |
 |![](https://i.ytimg.com/vi/8Cp0NgTxBSk/maxresdefault.jpg) |2026-06-25 16:55:01<br>cogitoedu<br>[Cuba's Medical Empire](https://www.youtube.com/watch?v=8Cp0NgTxBSk)<br>[00:35:11] |
-|![](https://i.ytimg.com/vi/dluP9Lo5uos/maxresdefault.jpg) |2026-06-25 15:07:46<br>thomasflight<br>[In Praise of Brilliant Voiceover](https://www.youtube.com/watch?v=dluP9Lo5uos)<br>[00:18:11] |
 |![](https://i.ytimg.com/vi/UEGWvb1k1mA/maxresdefault.jpg) |2026-06-24 16:40:17<br>kate.cassidy<br>[how deleting social media changed my politics](https://www.youtube.com/watch?v=UEGWvb1k1mA)<br>[00:32:12] |
 |![](https://i.ytimg.com/vi/vhYS1diXZMM/maxresdefault.jpg) |2026-06-24 15:33:06<br>_jared<br>[The Revolt Against Technology](https://www.youtube.com/watch?v=vhYS1diXZMM)<br>[00:41:25] |
 |![](https://i.ytimg.com/vi/OEHaf23y9Gs/maxresdefault.jpg) |2026-06-23 07:00:15<br>theinternetreviewed<br>[TINY LIES: AI Agents Posing As Real Humans](https://www.youtube.com/watch?v=OEHaf23y9Gs)<br>[00:16:56] |
@@ -824,7 +824,6 @@
 |![](https://i.ytimg.com/vi/-xOGdu365WU/maxresdefault.jpg) |2026-04-26 18:45:00<br>kate.cassidy<br>[corporate AI slop isn't just annoying. it's rewiring how we think.](https://www.youtube.com/watch?v=-xOGdu365WU)<br>[00:17:46] |
 |![](https://i.ytimg.com/vi/ejIeuaDn31w/maxresdefault.jpg) |2026-04-26 10:00:50<br>naynaflorence<br>[spring week in my life](https://www.youtube.com/watch?v=ejIeuaDn31w)<br>[00:16:21] |
 |![](https://i.ytimg.com/vi/DkPa2mEup6Y/maxresdefault.jpg) |2026-04-25 23:00:12<br>rcwaldun<br>[How To Never Forget What You Read - The Fieldnotes Method](https://www.youtube.com/watch?v=DkPa2mEup6Y)<br>[00:06:49] |
-|![](https://i.ytimg.com/vi/nz8WyVdk3Fw/maxresdefault.jpg) |2026-04-25 17:00:01<br>DarylTalksGames<br>[When Horror Mocks Your Humanity](https://www.youtube.com/watch?v=nz8WyVdk3Fw)<br>[00:39:10] |
 |![](https://i.ytimg.com/vi/gDt26ZIC5_4/maxresdefault.jpg) |2026-04-22 19:39:33<br>Moocake<br>[Liz Truss: The Worst Prime Minister](https://www.youtube.com/watch?v=gDt26ZIC5_4)<br>[00:35:08] |
 |![](https://i.ytimg.com/vi/462eEen2_d0/maxresdefault.jpg) |2026-04-20 23:16:32<br>savagebooks7482<br>[Warner Bros reeeaally didn't want you to see my Sinners video. So they blocked it...](https://www.youtube.com/watch?v=462eEen2_d0)<br>[00:33:54] |
 |![](https://i.ytimg.com/vi/872JcpP3FEM/maxresdefault.jpg) |2026-04-18 18:00:16<br>historiacivilis<br>[The City.](https://www.youtube.com/watch?v=872JcpP3FEM)<br>[00:33:49] |
